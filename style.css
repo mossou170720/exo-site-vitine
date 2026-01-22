@@ -1,0 +1,48 @@
+ /* Hero Section */
+        #accueil {
+            background-size: cover;
+            background-position: center;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #accueil .overlay {
+            background-color: rgba(0,0,0,0.5);
+            padding: 50px;
+            border-radius: 10px;
+        }
+
+        /* Cards Biens */
+        .card:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Section Témoignages */
+        #temoignages {
+            background: linear-gradient(135deg, #6c757d, #343a40);
+        }
+
+        /* Contact */
+        #contact {
+            background-size: cover;
+            background-position: center;
+        }
+        #contact .form-overlay {
+            background-color: rgba(255,255,255,0.85);
+            padding: 50px;
+            border-radius: 10px;
+        }
+
+        /* Footer */
+        footer p {
+            margin: 0;
+        }
+
+        /* Responsive spacing */
+        section {
+            padding-top: 80px;
+            padding-bottom: 80px;
+        }

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mayna Consulting - Agence Immobilière</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="style.css" rel="stylesheet">
+    <!-- Bootstrap CSS via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+</head>
+<body>
+
+<!--  1. NAVBAR  -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Mayna Consulting</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="#apropos">À propos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#biens">Nos Biens</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!--  2. HERO -->
+<section id="accueil" class="text-white" style="background-image: url('image/villa.png');">
+    <div class="overlay text-center">
+        <h1 class="display-4 fw-bold">Mayna Consulting</h1>
+        <p class="lead">Votre partenaire de confiance en immobilier</p>
+        <a href="#biens" class="btn btn-light btn-lg fw-bold">Voir nos biens</a>
+    </div>
+</section>
+
+<!--  3. À PROPOS  -->
+<section id="apropos" class="text-center">
+    <div class="container">
+        <h2 class="fw-bold mb-4">À propos de nous</h2>
+        <p class="lead">Mayna Consulting est une agence immobilière spécialisée dans la vente, la location et le conseil immobilier pour particuliers et entreprises. Notre objectif est de vous trouver le bien parfait, en toute confiance.</p>
+    </div>
+</section>
+
+<!-- 4. NOS BIENS  /NOS SERVICES -->
+<section id="biens" class="bg-light text-center">
+    <div class="container">
+        <h2 class="fw-bold mb-5">Nos Biens Immobiliers</h2>
+        <div class="row g-4">
+
+            <!-- Villa -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="image/villa.png" class="card-img-top" alt="Villa Moderne">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Villa Moderne</h5>
+                        <p class="card-text">Dakar - 3 chambres, 2 salles de bain</p>
+                        <a href="#" class="btn btn-primary w-100">Voir détails</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Appartement -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="image/appartement.png" class="card-img-top" alt="Appartement">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Appartement</h5>
+                        <p class="card-text">Almadies - 2 chambres</p>
+                        <a href="#" class="btn btn-primary w-100">Voir détails</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Terrain -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="image/terrain.png" class="card-img-top" alt="Terrain">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Terrain</h5>
+                        <p class="card-text">Diamniadio - 300 m²</p>
+                        <a href="#" class="btn btn-primary w-100">Voir détails</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!--  5. PARTENAIRES  -->
+<section class="text-center">
+    <div class="container">
+        <h2 class="fw-bold mb-4">Nos Partenaires</h2>
+        <div class="row g-4">
+            <div class="col-md-3 bg-light p-4 rounded shadow">Banques</div>
+            <div class="col-md-3 bg-light p-4 rounded shadow">Notaires</div>
+            <div class="col-md-3 bg-light p-4 rounded shadow">Promoteurs</div>
+            <div class="col-md-3 bg-light p-4 rounded shadow">Assurances</div>
+        </div>
+    </div>
+</section>
+
+<!-- 6. TEMOIGNAGES  -->
+<section id="temoignages" class="text-white">
+    <div class="container">
+        <h2 class="fw-bold mb-4 text-center">Témoignages</h2>
+        <div id="carouselTemoignages" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner text-center">
+                <div class="carousel-item active">
+                    <p class="fs-5">Grâce à Mayna Consulting, j’ai trouvé ma maison rapidement.</p>
+                    <strong> Client satisfait</strong>
+                </div>
+                <div class="carousel-item">
+                    <p class="fs-5">Service professionnel et fiable.</p>
+                    <strong> Investisseur</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--  7. CONTACT  -->
+<section id="contact" style="background-image: url('image/image.avif'); background-size: cover; background-position: center;">
+    <div class="container form-overlay">
+        <h2 class="fw-bold text-center mb-4">Contactez-nous</h2>
+        <form class="row g-3">
+            <div class="col-md-6">
+                <input type="text" class="form-control" placeholder="Nom complet" required>
+            </div>
+            <div class="col-md-6">
+                <input type="email" class="form-control" placeholder="Adresse email" required>
+            </div>
+            <div class="col-12">
+                <textarea class="form-control" rows="4" placeholder="Votre message" required></textarea>
+            </div>
+            <div class="col-12 text-center">
+                <button class="btn btn-primary btn-lg fw-bold">Envoyer</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+<!--  8. FOOTER  -->
+<footer class="bg-dark text-white text-center py-3">
+    <p>&copy; 2026 Mayna Consulting | Tous droits réservés</p>
+</footer>
+
+<!-- Bootstrap JS via CDN   POUR CE QUI EST DANS LE TEMOIGNANCE -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
